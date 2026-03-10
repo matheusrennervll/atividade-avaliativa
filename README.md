@@ -1,1 +1,1 @@
-# atividade-avaliativa
+# LP-ATIVIDADE-PONTUADA-1
